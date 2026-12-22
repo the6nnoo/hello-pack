@@ -1,0 +1,8 @@
+#!/bin/bash
+set -euo pipefail
+echo "== install =="
+npm install
+echo "== build =="
+npm run build
+echo "== start =="
+npm start
